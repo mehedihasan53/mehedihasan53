@@ -1,180 +1,109 @@
 <div align="center">
-  <img src="https://i.ibb.co/Dfpzwkzg/Mehedi-hasan-emon.png" alt="Mehedi Hasan Emon Banner" width="100%" />
+  <img src="./assets/hero.svg" width="100%" alt="Mehedi Hasan Emon — Frontend Developer, React Specialist, MERN Stack Developer" />
 </div>
-
-<h1 align="center">Assalamu Alaikum, I'm <span style="color:#3B82F6;">Mehedi Hasan Emon</span></h1>
- 
-<h3 align="center">💻 Frontend Developer | ⚛️ React Specialist | 🌐 MERN Stack Developer</h3> 
 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=4000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Building+Scalable+Web+Applications;Transforming+Ideas+into+Reality;Passionate+About+Clean+Code;Focused+on+User+Experience" alt="Typing SVG" />
-  </a> 
+  <a href="https://mehedi-hasan-emon.netlify.app/"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/mehedi-hasan-c3/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
+  <a href="mailto:mehedihasan.codes3@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email" /></a>
+  <a href="https://www.facebook.com/mehadi.hassan.1153/"><img src="./assets/btn-facebook.svg" height="44" alt="Facebook" /></a>
 </div>
 
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<div align="center">
+  <img src="./assets/about.svg" width="100%" alt="About Mehedi" />
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<div align="center">
+  <h2>🛠️ Skills &amp; Tech Stack</h2>
+  <img src="./assets/skills.svg" width="100%" alt="Skills" />
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<div align="center">
+  <h2>🚀 Featured Projects</h2>
+  <a href="https://snazzy-salamander-1be15f.netlify.app/"><img src="./assets/project-blood.svg" width="49%" alt="Blood Donation Platform" /></a>
+  <a href="https://animated-gingersnap-8dfbae.netlify.app/"><img src="./assets/project-pawmart.svg" width="49%" alt="PawMart Pet Shop" /></a>
+  <br/>
+  <a href="https://voluble-heliotrope-f0aabf.netlify.app/"><img src="./assets/project-gamehub.svg" width="49%" alt="GameHub" /></a>
+  <a href="https://glowing-marzipan-88af53.netlify.app/"><img src="./assets/project-bookstore.svg" width="49%" alt="Book Store" /></a>
+  <br/><br/>
+  🩸 <b>Blood Donation</b> — <a href="https://github.com/mehedihasan53/blood-donation-client">Frontend</a> · <a href="https://github.com/mehedihasan53/blood-donation-server">Backend</a><br/>
+  🐾 <b>PawMart</b> — <a href="https://github.com/mehedihasan53/A10_PawMart_Client">Client</a> · <a href="https://github.com/mehedihasan53/A10_PawMart_Server">Server</a><br/>
+  🎮 <b>GameHub</b> — <a href="https://github.com/mehedihasan53/A9-GameHub">Repository</a> · 📚 <b>Book Store</b> — <a href="https://github.com/mehedihasan53/Book-store-project">Repository</a>
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<div align="center">
+  <h2>📊 GitHub Stats</h2>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mehedihasan53&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=8B5CF6&text_color=E5E7EB&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehedihasan53&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=E5E7EB&langs_count=8" alt="Top Languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=mehedihasan53&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=3B82F6&currStreakLabel=60A5FA&sideLabels=E5E7EB&dates=9CA3AF" alt="GitHub Streak" />
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<div align="center">
+  <h2>🗺️ Growth Roadmap</h2>
+</div>
+
+```mermaid
+flowchart LR
+    A([⚛️ React & JS<br/>Advanced]):::done --> B([🧱 MERN Stack<br/>Active]):::now
+    B --> C([📘 TypeScript<br/>In Progress]):::now
+    C --> D([▲ Next.js<br/>Learning]):::now
+    D --> E([⚙️ Backend & APIs<br/>Expanding]):::next
+    E --> F([🌍 Open Source<br/>& Blogging]):::next
+    classDef done fill:#1E3A8A,stroke:#60A5FA,color:#fff
+    classDef now fill:#4C1D95,stroke:#A78BFA,color:#fff
+    classDef next fill:#0E7490,stroke:#22D3EE,color:#fff
+```
+
+<details>
+<summary><b>🌱 Current learning details</b></summary>
 <br/>
 
----
+**▲ Next.js** — ✅ App Router · ✅ Server Components · 🔄 API Routes with TypeScript · 📚 Authentication (NextAuth) · 🎯 Deployment optimization
 
-## 📬 Connect With Me 
+**⚙️ Express.js** — ✅ Routing & middleware · 🔄 REST API development · 📚 Database integration · 🎯 Error handling & validation · ⏳ Security implementation
 
-<div align="center">
- <a href="https://mehedi-hasan-emon.netlify.app/" target="_blank">
-  <img
-    src="https://img.shields.io/badge/Portfolio-FF6F61?style=for-the-badge&logo=appveyor&logoColor=white"
-    alt="Portfolio"
-  />
-</a>
+**🔨 Upcoming projects** — Blog Platform with CMS (Next.js + Express + MongoDB) · Task Management System (real-time) · E-commerce Dashboard (admin + analytics)
 
-  
-  <a href="https://www.linkedin.com/in/mehedi-hasan-c3/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+</details>
 
-  <a href="mailto:mehedihasan.codes3@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-
-  <a href="https://www.facebook.com/mehadi.hassan.1153/" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-
-
-</div>
-
-
----
-
-## 🛠️ Tech Stack & Expertise 
-
-### **Frontend Development**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-### **Backend & Database**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-### **Tools & Platforms**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
----
-
-## 📊 GitHub Statistics
-
- <div align="center">
-  
-| <img src="https://github-readme-stats.vercel.app/api?username=mehedihasan53&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=3B82F6&text_color=FFFFFF&include_all_commits=true&count_private=true" alt="GitHub Stats" /> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehedihasan53&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=3B82F6&text_color=FFFFFF&langs_count=8&exclude_repo=github-readme-stats" alt="Top Languages" /> |
-|:---:|:---:|
-| **GitHub Stats** | **Top Languages** |
-
-<br/>
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mehedihasan53&theme=radical&hide_border=true&background=0D1117&fire=3B82F6&ring=3B82F6&currStreakLabel=3B82F6)
-
-</div> 
-
----
-
-## 🏆 Featured Projects 
-
-### **🩸 Blood Donation Platform** | Full-Stack MERN Application
-*A comprehensive platform connecting blood donors with recipients in real-time*
-- **Tech:** React, Node.js, Express, MongoDB, Tailwind CSS, JWT
-- **Features:** User authentication, Donor matching, Appointment system, Admin dashboard
-- **Live Demo:** [🔗 View Project](https://snazzy-salamander-1be15f.netlify.app/)
-- **Code:** [Frontend](https://github.com/mehedihasan53/blood-donation-client) | [Backend](https://github.com/mehedihasan53/blood-donation-server)
-
-### **🐾 PawMart Pet Shop** | MERN E-commerce Platforms
-*Full-featured pet supplies store with cart, authentication, and payment integration*
-- **Tech:** React, Node.js, MongoDB, Firebase, Stripe API
-- **Features:** Product catalog, Shopping cart, User authentication, Payment gateway
-- **Live Demo:** [🔗 View Project](https://animated-gingersnap-8dfbae.netlify.app/)
-- **Code:** [Client](https://github.com/mehedihasan53/A10_PawMart_Client) | [Server](https://github.com/mehedihasan53/A10_PawMart_Server)
-
-### **🎮 GameHub** | React Gaming Platform
-*Interactive game discovery platform with advanced filtering and search*
-- **Tech:** React, JavaScript, CSS3, RAWG API
-- **Features:** Game catalog, Advanced filtering, Search functionality, Responsive design
-- **Live Demo:** [🔗 View Project](https://voluble-heliotrope-f0aabf.netlify.app/)
-- **Code:** [Repository](https://github.com/mehedihasan53/A9-GameHub)
-
-### **📚 Book Store** | JavaScript Application
-*Online bookstore with book management and cart functionality*
-- **Tech:** JavaScript, HTML5, CSS3, Local Storage
-- **Features:** Book catalog, Shopping cart, Filtering, Responsive layout
-- **Live Demo:** [🔗 View Project](https://glowing-marzipan-88af53.netlify.app/)
-- **Code:** [Repository](https://github.com/mehedihasan53/Book-store-project)
-
----
-
-## 📈 Skills Progression
-
-| Skill | Level | Proficiency |
-|-------|-------|-------------|
-| **React.js** | Advanced | ▰▰▰▰▰▰▰▰▰▰ 90% |
-| **JavaScript (ES6+)** | Advanced | ▰▰▰▰▰▰▰▰▰ 85% |
-| **Tailwind CSS** | Intermediate | ▰▰▰▰▰▰▰▰ 80% |
-| **Node.js** | Intermediate | ▰▰▰▰▰▰▰ 70% |
-| **MongoDB** | Learning | ▰▰▰▰▰▰ 65% |
-| **Express.js** | Learning | ▰▰▰▰▰ 60% |
----
-
-## 🎯 Current Focus & Development Goals
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
-
-| **Focus Area** | **Current Priority** | **Projects & Initiatives** | **Status** |
-|----------------|----------------------|----------------------------|------------|
-| **MERN Stack Mastery** | 🔥 **High Priority** | Blood Donation Platform<br>E-commerce Applications | 🚧 **Active Development** |
-| **TypeScript Integration** | 📚 **Learning Phase** | Converting JavaScript projects<br>Type-safe component library | 📖 **In Progress** |
-| **Advanced React Patterns** | 🎯 **Skill Building** | Custom hooks development<br>Performance optimization | 🔄 **Ongoing** |
-| **Backend Development** | ⚙️ **Expanding Skills** | REST API design<br>Database optimization | 📈 **Improving** |
-| **Open Source Contribution** | 🌱 **Future Focus** | GitHub projects contribution<br>Technical blogging | 📋 **Planned** |
-| **Professional Growth** | 💼 **Career Development** | Portfolio enhancement<br>Networking & interviews | 🎯 **Target** |
-
+  <h2>📝 Development Principles</h2>
+  <img src="./assets/principles.svg" width="100%" alt="Development principles" />
 </div>
 
+<img src="./assets/divider.svg" width="100%" alt="" />
 
+<div align="center">
+  <h2>🤝 Let's Build Something Together</h2>
+  <p>Open to collaboration, open-source work and new opportunities.</p>
+  <a href="mailto:mehedihasan.codes3@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/mehedi-hasan-c3/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
+  <a href="https://mehedi-hasan-emon.netlify.app/"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>
+</div>
 
-#### **🌱 Current Learning Focus**
+<!--
+OPTIONAL (needs the two GitHub Actions workflows). Remove these comment markers after they have run once:
 
-**Next.js Development:**
-- ✅ App Router implementation
-- ✅ Server Components
-- 🔄 API Routes with TypeScript
-- 📚 Authentication (NextAuth)
-- 🎯 Deployment optimization
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph" />
+</div>
 
-**Express.js Backend:**
-- ✅ Basic routing and middleware
-- 🔄 REST API development
-- 📚 Database integration
-- 🎯 Error handling & validation
-- ⏳ Security implementation
+<div align="center">
+  <img src="https://raw.githubusercontent.com/mehedihasan53/mehedihasan53/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake animation" />
+</div>
+-->
 
-**Full-Stack Projects:**
-1. **Blog Platform with CMS** (Next.js + Express + MongoDB)
-2. **Task Management System** (Real-time features)
-3. **E-commerce Dashboard** (Admin panel + analytics)
-
-
----
-
-## 📝 Development Principles
-
-- **Clarity over cleverness** — readable code matters more than fancy tricks
-- **User-first thinking** — UI and features are designed around real user needs  
-- **Scalable structure** — components, APIs, and state are built to grow  
-- **Consistency** — naming, folder structure, and patterns stay predictable  
-- **Problem-focused development** — solve the right problem before writing code  
-- **Continuous improvement** — refactor, learn, and iterate with purpose
-
+<img src="./assets/footer.svg" width="100%" alt="" />
