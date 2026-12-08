@@ -103,7 +103,7 @@ OPTIONAL (needs the two GitHub Actions workflows). Remove these comment markers 
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/mehedihasan53/mehedihasan53/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake animation" />
-</div>
+</div> 
 -->
 
 <img src="./assets/footer.svg" width="100%" alt="" />
