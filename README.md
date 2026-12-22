@@ -1,18 +1,21 @@
 <div align="center">
+  <h1>Mehedi Hasan Emon</h1>
+  <p><strong>Software Engineer · Frontend Developer · Dhaka, Bangladesh</strong></p>
   <img src="./assets/hero.svg" width="100%" alt="Mehedi Hasan Emon — Frontend Developer, React Specialist, MERN Stack Developer" />
 </div>
 
 <div align="center">
   <a href="https://mehedi-hasan-emon.netlify.app/"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/mehedi-hasan-c3/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/mehedihasanemondev/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
   <a href="mailto:mehedihasan.codes3@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email" /></a>
-  <a href="https://www.facebook.com/mehadi.hassan.1153/"><img src="./assets/btn-facebook.svg" height="44" alt="Facebook" /></a>
+  <a href="https://www.facebook.com/mehadihassanemondev/"><img src="./assets/btn-facebook.svg" height="44" alt="Facebook" /></a>
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
   <img src="./assets/about.svg" width="100%" alt="About Mehedi" />
+  <p>I build web applications with React and Next.js. My work ranges from helping people find blood donors to keeping track of university applications. I earned my B.Sc. in Computer Science and Engineering at City University, Bangladesh, where I studied how deep learning can improve ultrasound images.</p>
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -20,6 +23,8 @@
 <div align="center">
   <h2>🛠️ Skills &amp; Tech Stack</h2>
   <img src="./assets/skills.svg" width="100%" alt="Skills" />
+  <p>JavaScript · TypeScript · React · Next.js · Tailwind CSS<br/>
+  MERN stack · MongoDB · Express · Node.js · REST APIs · Firebase</p>
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -32,10 +37,29 @@
   <a href="https://voluble-heliotrope-f0aabf.netlify.app/"><img src="./assets/project-gamehub.svg" width="49%" alt="GameHub" /></a>
   <a href="https://glowing-marzipan-88af53.netlify.app/"><img src="./assets/project-bookstore.svg" width="49%" alt="Book Store" /></a>
   <br/><br/>
-  🩸 <b>Blood Donation</b> — <a href="https://github.com/mehedihasan53/blood-donation-client">Frontend</a> · <a href="https://github.com/mehedihasan53/blood-donation-server">Backend</a><br/>
-  🐾 <b>PawMart</b> — <a href="https://github.com/mehedihasan53/A10_PawMart_Client">Client</a> · <a href="https://github.com/mehedihasan53/A10_PawMart_Server">Server</a><br/>
-  🎮 <b>GameHub</b> — <a href="https://github.com/mehedihasan53/A9-GameHub">Repository</a> · 📚 <b>Book Store</b> — <a href="https://github.com/mehedihasan53/Book-store-project">Repository</a>
 </div>
+
+| Project | What it does | Code |
+| --- | --- | --- |
+| [BloodConnect](https://snazzy-salamander-1be15f.netlify.app/) | Helps people find blood donors by location. Donors, volunteers and admins manage requests through separate dashboards. | [Client](https://github.com/mehedihasan53/blood-donation-client) · [Server](https://github.com/mehedihasan53/blood-donation-server) |
+| [PawMart](https://animated-gingersnap-8dfbae.netlify.app/) | Lets visitors filter adoption listings, explore pet supplies and manage their own listings. | [Client](https://github.com/mehedihasan53/A10_PawMart_Client) · [Server](https://github.com/mehedihasan53/A10_PawMart_Server) |
+| **At-Taysir Hifz Madrasa** | A school management system for teachers and administrators to manage student records, classes and exam results. | Private |
+| **UniPilot** | I built this tracker to keep university deadlines, application decisions and document checklists in one place. | Private |
+| [GameHub](https://voluble-heliotrope-f0aabf.netlify.app/) | Helps players discover games, read about each title and find the developers behind it. | [Source](https://github.com/mehedihasan53/A9-GameHub) |
+| **Accident Alert Detection System** | An Arduino prototype that detects potential collisions and sends emergency alerts with GPS coordinates. | Hardware prototype |
+
+Also featured above · [Book Store](https://glowing-marzipan-88af53.netlify.app/) · [Source](https://github.com/mehedihasan53/Book-store-project)
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<h2 align="center">🔬 Research Publication</h2>
+
+**[Explainable Deep Learning-Based Super-Resolution for Multi-Organ Ultrasound Image Enhancement](https://www.scirp.org/journal/paperinformation?paperid=155934)**
+
+Md. Sajib Miah, **Mehedi Hasan Emon**, Md. Rakibul Hasan and Sraboni Ghosh Joya  
+*Open Journal of Radiology*, 16(4), 197–220 (2026) · [DOI 10.4236/ojrad.2026.164021](https://doi.org/10.4236/ojrad.2026.164021)
+
+We compared five deep learning models on ultrasound images of the breast, liver, kidney, carotid artery and thyroid. We measured image quality with PSNR and SSIM and used explainable AI techniques to examine which parts of each image influenced the models’ output.
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -90,7 +114,7 @@ flowchart LR
   <h2>🤝 Let's Build Something Together</h2>
   <p>Open to collaboration, open-source work and new opportunities.</p>
   <a href="mailto:mehedihasan.codes3@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/mehedi-hasan-c3/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/mehedihasanemondev/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
   <a href="https://mehedi-hasan-emon.netlify.app/"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>
 </div>
 
