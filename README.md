@@ -5,7 +5,7 @@
 </div>
 
 <div align="center">
-  <a href="https://mehedi-hasan-emon.netlify.app/"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>
+  <a href="https://mehedi-hasan-emon.vercel.app/"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/mehedihasanemondev/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
   <a href="mailto:mehedihasan.codes3@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email" /></a>
   <a href="https://www.facebook.com/mehadihassanemondev/"><img src="./assets/btn-facebook.svg" height="44" alt="Facebook" /></a>
@@ -41,12 +41,13 @@
 
 | Project | What it does | Code |
 | --- | --- | --- |
+| [MHE Store](https://mehedi-hasan-emon.vercel.app/projects/mhe-store) | A Bangla and English storefront with guest checkout, cash on delivery and order tracking. | Private |
 | [BloodConnect](https://snazzy-salamander-1be15f.netlify.app/) | Helps people find blood donors by location. Donors, volunteers and admins manage requests through separate dashboards. | [Client](https://github.com/mehedihasan53/blood-donation-client) · [Server](https://github.com/mehedihasan53/blood-donation-server) |
 | [PawMart](https://animated-gingersnap-8dfbae.netlify.app/) | Lets visitors filter adoption listings, explore pet supplies and manage their own listings. | [Client](https://github.com/mehedihasan53/A10_PawMart_Client) · [Server](https://github.com/mehedihasan53/A10_PawMart_Server) |
-| **At-Taysir Hifz Madrasa** | A school management system for teachers and administrators to manage student records, classes and exam results. | Private |
-| **UniPilot** | I built this tracker to keep university deadlines, application decisions and document checklists in one place. | Private |
+| [At-Taysir Hifz Madrasa](https://mehedi-hasan-emon.vercel.app/projects/at-taysir) | A school management system for teachers and administrators to manage student records, classes and exam results. | Private |
+| [UniPilot](https://mehedi-hasan-emon.vercel.app/projects/unipilot) | I built this tracker to keep university deadlines, application decisions and document checklists in one place. | Private |
 | [GameHub](https://voluble-heliotrope-f0aabf.netlify.app/) | Helps players discover games, read about each title and find the developers behind it. | [Source](https://github.com/mehedihasan53/A9-GameHub) |
-| **Accident Alert Detection System** | An Arduino prototype that detects potential collisions and sends emergency alerts with GPS coordinates. | Hardware prototype |
+| [Accident Alert Detection System](https://mehedi-hasan-emon.vercel.app/projects/accident-alert) | An Arduino prototype that detects potential collisions and sends emergency alerts with GPS coordinates. | Hardware prototype |
 
 Also featured above · [Book Store](https://glowing-marzipan-88af53.netlify.app/) · [Source](https://github.com/mehedihasan53/Book-store-project)
 
@@ -60,6 +61,8 @@ Md. Sajib Miah, **Mehedi Hasan Emon**, Md. Rakibul Hasan and Sraboni Ghosh Joya
 *Open Journal of Radiology*, 16(4), 197–220 (2026) · [DOI 10.4236/ojrad.2026.164021](https://doi.org/10.4236/ojrad.2026.164021)
 
 We compared five deep learning models on ultrasound images of the breast, liver, kidney, carotid artery and thyroid. We measured image quality with PSNR and SSIM and used explainable AI techniques to examine which parts of each image influenced the models’ output.
+
+[See how the models performed across five organs](https://mehedi-hasan-emon.vercel.app/research/ultrasound-super-resolution).
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -115,7 +118,7 @@ flowchart LR
   <p>Open to collaboration, open-source work and new opportunities.</p>
   <a href="mailto:mehedihasan.codes3@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/mehedihasanemondev/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
-  <a href="https://mehedi-hasan-emon.netlify.app/"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>
+  <a href="https://mehedi-hasan-emon.vercel.app/"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>
 </div>
 
 <!--
