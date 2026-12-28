@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 274" width="600" height="274" font-family="Arial,sans-serif">
+<title>BloodConnect · Blood donation</title>
+<defs><radialGradient id="a" cx="90%" cy="10%" r="90%"><stop stop-color="#ff899e" stop-opacity=".19"/><stop offset="1" stop-color="#ff899e" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="598" height="272" rx="24" fill="#0d172b" stroke="#2b405c"/>
+<rect x="1" y="1" width="598" height="272" rx="24" fill="url(#a)"/>
+<g fill="#ff899e"><text x="31" y="44" font-size="17" font-weight="bold" letter-spacing="2">02   /   BLOOD DONATION</text>
+<path d="M62 10C46 38 22 56 22 79A40 40 0 1 0 102 79C102 56 78 38 62 10ZM42 78H55L62 62L70 92L77 78H87" transform="translate(435 65)" stroke="#ff899e" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="30" y="113" font-size="45" font-weight="bold" fill="#f3f8ff">BloodConnect</text>
+<text x="31" y="161" font-size="23" fill="#d0def5">Find donors by location</text>
+<text x="31" y="192" font-size="19" fill="#abc0de">Coordinate requests across three roles.</text>
+<path d="M31 222H568" stroke="#36465f"/><text x="31" y="252" font-size="16" font-weight="bold" letter-spacing="2">SOURCE CODE</text><path d="M546 252L561 237M548 237H561V250" stroke="#ff899e" stroke-width="3" fill="none"/></g></svg>

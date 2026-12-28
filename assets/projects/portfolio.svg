@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 274" width="600" height="274" font-family="Arial,sans-serif">
+<title>Portfolio · Interactive web</title>
+<defs><radialGradient id="a" cx="90%" cy="10%" r="90%"><stop stop-color="#85abff" stop-opacity=".19"/><stop offset="1" stop-color="#85abff" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="598" height="272" rx="24" fill="#0d172b" stroke="#2b405c"/>
+<rect x="1" y="1" width="598" height="272" rx="24" fill="url(#a)"/>
+<g fill="#85abff"><text x="31" y="44" font-size="17" font-weight="bold" letter-spacing="2">06   /   INTERACTIVE WEB</text>
+<path d="M62 7L111 35V90L62 118L13 90V35ZM13 35L62 63L111 35M62 63V118M62 7V35L13 63M62 35L111 63" transform="translate(435 65)" stroke="#85abff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="30" y="113" font-size="45" font-weight="bold" fill="#f3f8ff">Portfolio</text>
+<text x="31" y="161" font-size="23" fill="#d0def5">Explore my work in 3D</text>
+<text x="31" y="192" font-size="19" fill="#abc0de">Read case studies and research notes.</text>
+<path d="M31 222H568" stroke="#36465f"/><text x="31" y="252" font-size="16" font-weight="bold" letter-spacing="2">SOURCE CODE</text><path d="M546 252L561 237M548 237H561V250" stroke="#85abff" stroke-width="3" fill="none"/></g></svg>
