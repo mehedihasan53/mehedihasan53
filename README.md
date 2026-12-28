@@ -73,8 +73,8 @@ At **Digitex Crew**, I built reusable React components, integrated REST APIs and
 
 <p align="center">
 <a href="https://mehedi-hasan-emon.vercel.app/"><picture>
-  <source media="(max-width: 760px)" srcset="./assets/project-links/portfolio-sm.svg">
-  <img src="./assets/project-links/portfolio.svg" width="100%" alt="Portfolio · Interactive web portfolio with React, Three.js and Vite"/>
+  <source media="(max-width: 760px)" srcset="./assets/project-links/portfolio-hero-sm.svg">
+  <img src="./assets/project-links/portfolio-hero.svg" width="100%" alt="Portfolio · Interactive web portfolio with React, Three.js and Vite"/>
 </picture></a><br/>
 <a href="https://github.com/mehedihasan53/portfolio_mehedi"><img src="./assets/project-links/code.svg" width="147" alt="Portfolio · Source Code"/></a>
 <a href="https://mehedi-hasan-emon.vercel.app/"><img src="./assets/project-links/live.svg" width="147" alt="Portfolio · Live Preview"/></a>
