@@ -20,7 +20,7 @@ def query(data):
 def fetch():
     data=query("""{user(login:"mehedihasan53"){
       contributionsCollection {
-        totalCommitContributions totalPullRequestContributions
+        totalCommitContributions
         contributionCalendar {totalContributions weeks {contributionDays {date contributionCount weekday}}}
       }
     }}""")
@@ -29,7 +29,7 @@ def fetch():
     while True:
         page=query("""{user(login:"mehedihasan53"){
             repositories(first:80,after:%s,privacy:PUBLIC,ownerAffiliations:[OWNER],isFork:false){
-              nodes {stargazerCount primaryLanguage {name}}
+              nodes {primaryLanguage {name}}
               pageInfo {hasNextPage endCursor}
             }}}""" % cursor)["repositories"]
         repos.extend(page["nodes"])
@@ -47,21 +47,14 @@ def render(stats,repos):
         streak=streak+1 if d["contributionCount"] else 0
         best=max(streak,best)
     langs=Counter(r["primaryLanguage"]["name"] for r in repos if r["primaryLanguage"])
-    stars=sum(r["stargazerCount"] for r in repos)
     def label(x,y,size,text,color="#e9f2ff"):
         return f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}">{escape(str(text))}</text>'
-    svg=['<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="390" viewBox="0 0 1080 390" font-family="Arial,sans-serif"><rect width="1080" height="390" fill="#0c1527" rx="22"/>']
-    svg.append(label(36,38,18,'GITHUB   /   '+days[0]['date']+'   —   '+days[-1]['date'],'#77deff'))
-    for i,(k,v) in enumerate([("Contributions",cal["totalContributions"]),("Commits",stats["totalCommitContributions"]),("Pull requests",stats["totalPullRequestContributions"]),("Streak · days",streak),("Best · days",best)]):
-        svg.extend([label(36+i*205,92,35,v),label(36+i*205,119,18,k,"#b7c7e2")])
-    for i,w in enumerate(weeks):
-        for d in w["contributionDays"]:
-            n=d["contributionCount"]
-            color=["#1d3049","#265da5","#407fea","#60c7fa","#89f8db"][min(n.bit_length(),4)]
-            svg.append(f'<rect x="{36+i*18.8:.1f}" y="{148+18*d["weekday"]}" width="15" height="15" rx="3" fill="{color}"/>')
-    svg.append('<rect x="32" y="144" width="4" height="130" rx="2" fill="#e2fcff" opacity=".48"><animate attributeName="x" values="32;1044;32" dur="18s" repeatCount="indefinite"/></rect>')
-    svg.append(label(36,312,19,f'{len(repos)} public, non-fork repositories   /   {stars} stars   /   Primary languages by repository','#abbfea'))
-    svg.append(label(36,354,21,'     ·     '.join(f'{k} ({v})' for k,v in langs.most_common(4))))
+    svg=['<svg xmlns="http://www.w3.org/2000/svg" width="900" height="284" viewBox="0 0 900 284" font-family="Arial,sans-serif"><rect width="900" height="284" fill="#0c1527" rx="22"/>']
+    svg.append(label(30,40,24,'GITHUB   /   '+days[0]['date']+'   —   '+days[-1]['date'],'#77deff'))
+    for i,(k,v) in enumerate([("Contributions",cal["totalContributions"]),("Commits",stats["totalCommitContributions"]),("Public repos",len(repos)),("Streak · days",streak),("Best · days",best)]):
+        svg.extend([label(30+i*173,110,43,v),label(30+i*173,149,23,k,"#b7c7e2")])
+    svg.append(label(30,205,21,'Primary language by public repository · excludes forks','#abbfea'))
+    svg.append(label(30,253,25,'     ·     '.join(f'{k[:14]} ({v})' for k,v in langs.most_common(3))))
     return ''.join(svg)+'</svg>'
 
 def isometric(stats):

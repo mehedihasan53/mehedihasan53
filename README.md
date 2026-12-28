@@ -1,85 +1,67 @@
-<div align="center">
-  <img src="./assets/profile-hero.svg" width="100%" alt="Mehedi Hasan Emon, software engineer based in Dhaka, Bangladesh" />
-  <h1>Mehedi Hasan Emon</h1>
-  <p><strong>Software Engineer · Full-Stack Web Developer · Dhaka, Bangladesh</strong></p>
-  <a href="https://mehedi-hasan-emon.vercel.app/"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/mehedihasanemondev/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
-  <a href="mailto:mehedihasan.codes3@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email" /></a>
-  <br/>
-  <a href="https://scholar.google.com/citations?user=PaRtaVkAAAAJ"><img src="./assets/scholar-link.svg" height="44" alt="Google Scholar"/></a>
-  <a href="https://orcid.org/0009-0000-0192-9442"><img src="./assets/orcid-link.svg" height="44" alt="ORCID"/></a>
-  <a href="https://doi.org/10.4236/ojrad.2026.164021"><img src="./assets/paper-link.svg" height="44" alt="Publication"/></a>
-</div>
-
-## About me
-
-I build web applications with **React, Next.js and Node.js**. In BloodConnect, I worked on how people find nearby blood donors. I built UniPilot to answer a question I kept asking while applying to universities: which application needs my attention next?
-
-I studied computer science at City University, Bangladesh, where I worked on deep learning for ultrasound images. I’m interested in how we can tell whether an image enhancement model has improved the details that matter.
-
-<img src="./assets/highlights.svg" width="100%" alt="Over three years in software development, a B.Sc. in CSE, one research paper and first place in a course project"/>
-
-<details open>
-<summary><strong>Developer terminal</strong></summary>
-
-<img src="./assets/about.svg" width="100%" alt="Mehedi Hasan Emon · React, Node.js, Express, MongoDB, Firebase, Next.js and TypeScript"/>
-
-</details>
-
-## Featured projects
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/v3/mobile.svg">
+  <img src="./assets/profile-hero.svg" width="100%" alt="Mehedi Hasan Emon, software engineer in Dhaka, Bangladesh"/>
+</picture>
 
 <p align="center">
-  <a href="https://github.com/mehedihasan53/mhe-store-showcase"><img width="49%" src="./assets/projects/mhe-store.svg" alt="MHE Store — Commerce. Browse in Bangla or English. Check out as a guest and track orders."/></a>
-  <a href="https://github.com/mehedihasan53/blood-donation-client"><img width="49%" src="./assets/projects/blood.svg" alt="BloodConnect — Blood donation. Find donors by location. Coordinate requests across three roles."/></a><br/>
-  <a href="https://github.com/mehedihasan53/A10_PawMart_Client"><img width="49%" src="./assets/projects/pawmart.svg" alt="PawMart — Pet adoption. Explore adoption listings. Filter results and manage listings."/></a>
-  <a href="https://github.com/mehedihasan53/at-taysir-showcase"><img width="49%" src="./assets/projects/at-taysir.svg" alt="At-Taysir — School management. Organize academic records. Manage classes, marks and results."/></a><br/>
-  <a href="https://github.com/mehedihasan53/unipilot-showcase"><img width="49%" src="./assets/projects/unipilot.svg" alt="UniPilot — Higher education. Track university applications. Keep deadlines and documents together."/></a>
-  <a href="https://github.com/mehedihasan53/portfolio_mehedi"><img width="49%" src="./assets/projects/portfolio.svg" alt="Portfolio — Interactive web. Explore my work in 3D. Read case studies and research notes."/></a><br/>
+<a href="https://mehedi-hasan-emon.vercel.app/"><img src="./assets/v3/link0.svg" width="99" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/mehedihasanemondev/"><img src="./assets/v3/link1.svg" width="99" alt="LinkedIn"/></a>
+<a href="mailto:mehedihasan.codes3@gmail.com"><img src="./assets/v3/link2.svg" width="99" alt="Email Mehedi Hasan Emon"/></a>
 </p>
 
-| Project | What I built | Explore |
-| --- | --- | --- |
-| **MHE Store** | A bilingual storefront with guest checkout, cash on delivery and order tracking. | [Case study](https://mehedi-hasan-emon.vercel.app/projects/mhe-store) |
-| **BloodConnect** | Donor search by location and separate dashboards for donors, volunteers and administrators. | [Demo](https://snazzy-salamander-1be15f.netlify.app/) · [API](https://github.com/mehedihasan53/blood-donation-server) |
-| **PawMart** | Adoption listings and pet supplies with filters and tools for managing listings. | [Demo](https://animated-gingersnap-8dfbae.netlify.app/) · [API](https://github.com/mehedihasan53/A10_PawMart_Server) |
-| **At-Taysir Hifz Madrasa** | A school management system for class records, marks and result sheets. In development. | [Case study](https://mehedi-hasan-emon.vercel.app/projects/at-taysir) |
-| **UniPilot** | A private dashboard for university deadlines, checklists and admission decisions. | [Case study](https://mehedi-hasan-emon.vercel.app/projects/unipilot) |
-| **Portfolio** | An interactive React and Three.js site with project walkthroughs and research notes. | [Visit](https://mehedi-hasan-emon.vercel.app/) |
+I'm **Mehedi Hasan Emon**, a software engineer in Dhaka, Bangladesh. I build full-stack applications with React, Next.js and Node.js. My work ranges from helping people find blood donors to tracking university applications. I also co-authored a [study on ultrasound image enhancement](#research).
+
+<p align="center">
+<img src="./assets/v3/highlight0.svg" width="157" alt="3+ years in software development"/>
+<img src="./assets/v3/highlight1.svg" width="157" alt="B.Sc. in CSE, City University"/>
+<img src="./assets/v3/highlight2.svg" width="157" alt="One medical imaging publication"/>
+<img src="./assets/v3/highlight3.svg" width="157" alt="First place for the Accident Alert course project"/>
+</p>
+
+## Experience
+
+<img src="./assets/v3/career.svg" width="625" alt="Junior Software Engineer at Digitex Crew · May 2023 to August 2026 · Remote"/>
+
+At **Digitex Crew**, I built reusable React components, integrated REST APIs and worked with designers to resolve layout issues across screen sizes. I also reviewed code, tested releases and documented deployments.
+
+## Selected projects
+
+<p align="center">
+<a href="https://github.com/mehedihasan53/mhe-store-showcase"><img src="./assets/v3/mhe-store.svg" width="397" alt="MHE Store · Bilingual e-commerce with Next.js, Prisma and PostgreSQL"/></a>
+<a href="https://github.com/mehedihasan53/blood-donation-client"><img src="./assets/v3/bloodconnect.svg" width="397" alt="BloodConnect · Donor search with React, Express and MongoDB"/></a>
+<a href="https://github.com/mehedihasan53/A10_PawMart_Client"><img src="./assets/v3/pawmart.svg" width="397" alt="PawMart · Adoption and supplies with React, TanStack Query and Firebase"/></a>
+<a href="https://github.com/mehedihasan53/at-taysir-showcase"><img src="./assets/v3/at-taysir.svg" width="397" alt="At-Taysir · School management with Next.js, Firebase and Supabase"/></a>
+<a href="https://github.com/mehedihasan53/unipilot-showcase"><img src="./assets/v3/unipilot.svg" width="397" alt="UniPilot · University application and deadline tracker"/></a>
+<a href="https://github.com/mehedihasan53/portfolio_mehedi"><img src="./assets/v3/portfolio.svg" width="397" alt="Portfolio · Interactive web portfolio with React, Three.js and Vite"/></a>
+</p>
 
 <details>
-<summary>More projects</summary>
+<summary><strong>Project demos, source code and case studies</strong></summary>
+
+- **[MHE Store](https://github.com/mehedihasan53/mhe-store-showcase)** · Bilingual e-commerce, guest checkout and order tracking. [Case study](https://mehedi-hasan-emon.vercel.app/projects/mhe-store)
+- **[BloodConnect](https://github.com/mehedihasan53/blood-donation-client)** · Find blood donors by location and coordinate requests across three roles. [Demo](https://snazzy-salamander-1be15f.netlify.app/) · [API source](https://github.com/mehedihasan53/blood-donation-server)
+- **[PawMart](https://github.com/mehedihasan53/A10_PawMart_Client)** · Manage adoption listings and shop for pet supplies. [Demo](https://animated-gingersnap-8dfbae.netlify.app/) · [API source](https://github.com/mehedihasan53/A10_PawMart_Server)
+- **[At-Taysir Hifz Madrasa](https://github.com/mehedihasan53/at-taysir-showcase)** · Manage class records and exam results. In development. [Case study](https://mehedi-hasan-emon.vercel.app/projects/at-taysir)
+- **[UniPilot](https://github.com/mehedihasan53/unipilot-showcase)** · Review university deadlines, documents and decisions. [Case study](https://mehedi-hasan-emon.vercel.app/projects/unipilot)
+- **[3D portfolio](https://github.com/mehedihasan53/portfolio_mehedi)** · Explore my React and Three.js work. [Visit the site](https://mehedi-hasan-emon.vercel.app/)
 
 - [Accident Alert Detection System](https://mehedi-hasan-emon.vercel.app/projects/accident-alert) · An Arduino prototype that sends GPS coordinates in an emergency alert.
 - [GameHub](https://github.com/mehedihasan53/A9-GameHub) · A React game catalog with developer information and game details.
 - [Book Store](https://github.com/mehedihasan53/Book-store-project) · A JavaScript bookstore project.
-
 </details>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-## Professional experience
-
-**Junior Software Engineer · Digitex Crew**  
-May 2023 – August 2026 · Remote
-
-- Built reusable React components and connected them to REST APIs.
-- Worked with designers to refine interfaces and debugged issues across screen sizes.
-- Reviewed code, tested changes and documented deployment steps.
 
 ## Technology stack
 
-<img src="./assets/skills.svg" width="100%" alt="Frontend, backend, database and deployment tools"/>
+<p align="center">
+<img src="./assets/v3/tech0.svg" width="397" alt="Frontend · React, Next.js and TypeScript"/>
+<img src="./assets/v3/tech1.svg" width="397" alt="Backend · Node.js, Express and REST"/>
+<img src="./assets/v3/tech2.svg" width="397" alt="Data · MongoDB, Supabase and Prisma"/>
+<img src="./assets/v3/tech3.svg" width="397" alt="Interface · Tailwind CSS, Three.js and GSAP"/>
+<img src="./assets/v3/tech4.svg" width="397" alt="Delivery · Git, GitHub, Vercel and Netlify"/>
+<img src="./assets/v3/tech5.svg" width="397" alt="Research · Python, Google Colab and SHAP"/>
+</p>
 
-| Area | Technologies |
-| --- | --- |
-| Frontend | JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS |
-| Motion and visualization | Three.js, GSAP, Framer Motion, Recharts |
-| Backend and data | Node.js, Express, MongoDB, Supabase, Firebase, REST APIs |
-| Authentication | Firebase Auth, JWT, NextAuth.js |
-| Tools | Git, GitHub, VS Code, Vercel, Netlify |
-| Research | Python, Google Colab, SHAP, Grad-XAI |
-
-## Research publication
+## Research
 
 <a href="https://doi.org/10.4236/ojrad.2026.164021"><img src="./assets/research.svg" width="100%" alt="Ultrasound super-resolution research, Open Journal of Radiology, 2026"/></a>
 
@@ -88,38 +70,48 @@ May 2023 – August 2026 · Remote
 Md. Sajib Miah, **Mehedi Hasan Emon**, Rakibul Hasan and Sraboni Ghosh Joya  
 *Open Journal of Radiology*, 16(4), 197–220 · December 2026
 
-We compared EDSR, RCAN, ESRGAN, Real-ESRGAN and SwinIR on ultrasound images of the breast, liver, kidney, carotid artery and thyroid. The strongest results varied by organ. We measured image quality with PSNR and SSIM and used Grad-XAI and SHAP to examine which areas influenced the models’ output.
+We compared EDSR, RCAN, ESRGAN, Real-ESRGAN and SwinIR across five organs. The best model varied by organ. We measured image quality with PSNR and SSIM and used Grad-XAI and SHAP to study how each model used the image. [Read the findings](https://mehedi-hasan-emon.vercel.app/research/ultrasound-super-resolution).
 
-[Research summary](https://mehedi-hasan-emon.vercel.app/research/ultrasound-super-resolution) · [Google Scholar](https://scholar.google.com/citations?user=PaRtaVkAAAAJ) · [ORCID](https://orcid.org/0009-0000-0192-9442)
+<p align="center">
+<a href="https://scholar.google.com/citations?user=PaRtaVkAAAAJ"><img src="./assets/v3/link3.svg" width="99" alt="Google Scholar"/></a>
+<a href="https://orcid.org/0009-0000-0192-9442"><img src="./assets/v3/link4.svg" width="99" alt="ORCID"/></a>
+<a href="https://doi.org/10.4236/ojrad.2026.164021"><img src="./assets/v3/link5.svg" width="99" alt="Publication"/></a>
+</p>
 
 ## Education and achievements
 
-- **B.Sc. in Computer Science and Engineering** · City University, Bangladesh
-- **First place** · Accident Alert Detection System, System Analysis and Design course
-- **Participant** · ICPC Asia Dhaka Preliminary Contest 2024
+<img src="./assets/v3/education.svg" width="700" alt="B.Sc. in CSE at City University, first place in System Analysis and Design, ICPC Asia Dhaka Preliminary Contest 2024"/>
+
+I earned my **B.Sc. in Computer Science and Engineering at City University, Bangladesh**. Our [Accident Alert Detection System](https://mehedi-hasan-emon.vercel.app/projects/accident-alert) took first place in the System Analysis and Design course. I participated in the ICPC Asia Dhaka Preliminary Contest in 2024.
 
 ## GitHub activity
 
-<img src="./assets/activity.svg" width="100%" alt="GitHub activity, commits, pull requests, streaks, contributions and primary languages"/>
+<img src="./assets/activity.svg" width="100%" alt="Contribution count, commits, public repositories, streaks and languages"/>
 
-<img src="./assets/contributions-3d.svg" width="100%" alt="Animated 3D contribution calendar with a column for each day"/>
+<details>
+<summary>Animated 3D contribution calendar and counting method</summary>
 
-[Daily update workflow](https://github.com/mehedihasan53/mehedihasan53/actions/workflows/activity.yml) · Streaks cover the displayed calendar. Languages are counted by public, non-fork repository.
+<img src="./assets/contributions-3d.svg" width="100%" alt="Daily contribution volume in 3D"/>
 
-## Learning roadmap
+[Daily workflow](https://github.com/mehedihasan53/mehedihasan53/actions/workflows/activity.yml) · Streaks use the displayed period. Repository and language counts exclude forks and private repositories.
 
-<img src="./assets/roadmap.svg" width="100%" alt="Next.js and TypeScript, API design and testing, PostgreSQL and explainable AI"/>
+</details>
 
-## Development principles
+<details>
+<summary>Developer terminal, learning roadmap and engineering principles</summary>
 
-<img src="./assets/principles.svg" width="100%" alt="Clarity, user-first thinking, scalable structure, consistency, problem solving and continuous improvement"/>
+<img src="./assets/about.svg" width="100%" alt="Developer terminal with my stack and background"/>
+<img src="./assets/roadmap.svg" width="100%" alt="Next.js, testing, PostgreSQL and explainable AI"/>
+<img src="./assets/principles.svg" width="100%" alt="Clear code, user needs, consistency and continuous improvement"/>
 
-<div align="center">
-  <h2>Get in touch</h2>
-  <p>I'm open to software engineering roles and collaboration on web applications and medical imaging research.</p>
-  <a href="https://mehedi-hasan-emon.vercel.app/"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/mehedihasanemondev/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
-  <a href="mailto:mehedihasan.codes3@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email" /></a>
-  <br/>
-  <img src="./assets/footer.svg" width="100%" alt="Thanks for visiting"/>
-</div>
+**Also in my toolkit** · JavaScript, HTML, CSS, Framer Motion, Recharts, Firebase Auth, JWT, NextAuth.js and VS Code.
+
+</details>
+
+## Get in touch
+
+I'm open to software engineering roles and collaboration on web applications and medical imaging research.
+
+[Portfolio](https://mehedi-hasan-emon.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mehedihasanemondev/) · [Email me](mailto:mehedihasan.codes3@gmail.com)
+
+<img src="./assets/footer.svg" width="100%" alt="Thanks for visiting"/>
