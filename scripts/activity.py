@@ -50,7 +50,7 @@ def render(stats,repos):
     stars=sum(r["stargazerCount"] for r in repos)
     def label(x,y,size,text,color="#e9f2ff"):
         return f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}">{escape(str(text))}</text>'
-    svg=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 390" font-family="Arial,sans-serif"><rect width="1080" height="390" fill="#0c1527" rx="22"/>']
+    svg=['<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="390" viewBox="0 0 1080 390" font-family="Arial,sans-serif"><rect width="1080" height="390" fill="#0c1527" rx="22"/>']
     svg.append(label(36,38,18,'GITHUB   /   '+days[0]['date']+'   —   '+days[-1]['date'],'#77deff'))
     for i,(k,v) in enumerate([("Contributions",cal["totalContributions"]),("Commits",stats["totalCommitContributions"]),("Pull requests",stats["totalPullRequestContributions"]),("Streak · days",streak),("Best · days",best)]):
         svg.extend([label(36+i*205,92,35,v),label(36+i*205,119,18,k,"#b7c7e2")])
@@ -64,5 +64,28 @@ def render(stats,repos):
     svg.append(label(36,354,21,'     ·     '.join(f'{k} ({v})' for k,v in langs.most_common(4))))
     return ''.join(svg)+'</svg>'
 
+def isometric(stats):
+    """Draw seven rows of day columns, with height scaled by activity."""
+    weeks=stats["contributionCalendar"]["weeks"]
+    parts=['<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="345" viewBox="0 0 1080 345"><rect width="1080" height="345" rx="22" fill="#0c1527"/>',
+           '<text x="36" y="42" font-family="Arial,sans-serif" font-size="19" fill="#9bdeff">CONTRIBUTIONS   /   ONE COLUMN PER DAY</text>']
+    route=[]
+    for i,week in enumerate(weeks):
+        row=[]
+        for d in week['contributionDays']:
+            n=d['contributionCount']
+            x=145+i*17-d['weekday']*17
+            y=140+i*2+d['weekday']*10
+            h=min(85,3+n*5)
+            top=['#344566','#4578c8','#51c2ff','#8a9cff','#a4f5e0'][min(n.bit_length(),4)]
+            parts.append(f'<g transform="translate({x} {y-h})"><path fill="#213554" d="M-15 0l15 5v{h}l-15 -5Z"/><path fill="#395ca0" d="M15 0L0 5v{h}l15 -5Z"/><path fill="{top}" d="M-15 0L0 -5L15 0L0 5Z"/></g>')
+            row.append(f'{x} {y-h}')
+        route.extend(row[::-1] if i%2 else row)
+    line='M'+'L'.join(route)
+    parts.append(f'<path d="{line}" pathLength="1000" fill="none" stroke="#e6faff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="16 1000"><animate attributeName="stroke-dashoffset" from="16" to="-1000" dur="42s" repeatCount="indefinite"/></path>')
+    return ''.join(parts)+'</svg>'
+
 if __name__=="__main__":
-    Path("assets/activity.svg").write_text(render(*fetch()), encoding="utf-8")
+    stats,repos=fetch()
+    Path("assets/activity.svg").write_text(render(stats,repos), encoding="utf-8")
+    Path("assets/contributions-3d.svg").write_text(isometric(stats), encoding="utf-8")
