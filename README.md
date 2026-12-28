@@ -153,10 +153,14 @@ I earned my **B.Sc. in Computer Science and Engineering at City University, Bang
 
 </details>
 
-## Get in touch
+<h2 align="center">Get in touch</h2>
 
-I'm open to software engineering roles and collaboration on web applications and medical imaging research.
+<p align="center">I'm open to software engineering roles and collaboration on web applications and medical imaging research.</p>
 
-[Portfolio](https://mehedi-hasan-emon.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mehedihasanemondev/) · [Email me](mailto:mehedihasan.codes3@gmail.com)
+<p align="center">
+<a href="mailto:mehedihasan.codes3@gmail.com"><img src="./assets/contact/email.svg" width="104" alt="Email me"/></a>
+<a href="https://www.linkedin.com/in/mehedihasanemondev/"><img src="./assets/contact/linkedin.svg" width="104" alt="LinkedIn"/></a>
+<a href="https://mehedi-hasan-emon.vercel.app/"><img src="./assets/contact/portfolio.svg" width="104" alt="Portfolio"/></a>
+</p>
 
 <img src="./assets/footer.svg" width="100%" alt="Thanks for visiting"/>
