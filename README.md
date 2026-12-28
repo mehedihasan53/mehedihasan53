@@ -102,6 +102,8 @@ We compared EDSR, RCAN, ESRGAN, Real-ESRGAN and SwinIR on ultrasound images of t
 
 <img src="./assets/activity.svg" width="100%" alt="GitHub activity, commits, pull requests, streaks, contributions and primary languages"/>
 
+<img src="./assets/contributions-3d.svg" width="100%" alt="Animated 3D contribution calendar with a column for each day"/>
+
 [Daily update workflow](https://github.com/mehedihasan53/mehedihasan53/actions/workflows/activity.yml) · Streaks cover the displayed calendar. Languages are counted by public, non-fork repository.
 
 ## Learning roadmap
